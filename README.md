@@ -1,6 +1,6 @@
 # AI & Workflow Automation Portfolio
 
-Practical automation workflows built for **commercial operations and customer success**—designed to eliminate manual reporting, reduce busywork, and surface actionable signals early. Built with low-code tools (starting with n8n) so teams can run, adapt, and scale them quickly.
+Practical automation workflows built for **commercial operations **—designed to eliminate manual reporting, reduce busywork, and surface actionable signals early. Built with n8n tool. 
 
 ---
 
