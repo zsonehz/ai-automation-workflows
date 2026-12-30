@@ -1,6 +1,6 @@
 # Workflow Automation Portfolio
 
-Practical automation workflows built for commercial operations, designed to help with manual reporting, reduce work, and surface actionable signals early. (Built with n8n tool) 
+Practical automation workflows that I have built for commercial operations, designed to help with manual reporting, reduce work, and surface actionable signals early. (Built with n8n tool) 
 
 ---
 
